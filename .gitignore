@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Virtualenv
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector stores / indexes
+.chroma/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
